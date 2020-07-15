@@ -12,7 +12,7 @@
 4. Buka folder **ci_4-login menggunakan sublimetext**
 
 5. Buka Models UserModel.php -> **app/Models/UserModel** dan ketikan seperti berikut : <br>
-   * `function __construct {... }` untuk mengkoneksikan ke database <br>
+* `function __construct {... }` untuk mengkoneksikan ke database <br>
    * `function tampildata(){....}` untuk menampilkan data dari database. <br>
    * `fuction simpan($data){....}` untuk menyimpan data user yang di tambahkan dari formtambah. <br>
    * `function ambildata($id){....}` untuk mengambil data user yg akan di tampilkan pada formedit. <br>
