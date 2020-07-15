@@ -13,6 +13,9 @@
 
 5. Buka Models UserModel.php -> **app/Models/UserModel** dan ketikan seperti berikut : <br>
 * `function __construct {... }` untuk mengkoneksikan ke database <br>
+* `function tampildata(){....}` untuk menampilkan data dari database. <br>
+* `fuction simpan($data){....}` untuk menyimpan data user yang di tambahkan dari formtambah. <br>
+* 
 
 
 ![](https://github.com/latifah016/CRUD-Login_CI-4/blob/master/Models-UserModel.PNG)
