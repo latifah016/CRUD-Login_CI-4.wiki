@@ -37,7 +37,7 @@
    * 
 
 9. Buka Views viewformtambah -> **app/Views/viewformtambah.php** dan ketikan seperti berikut : <br>
-   *
+   * 
 
    * 
 
