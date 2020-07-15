@@ -45,8 +45,9 @@
 
    ![](https://github.com/latifah016/CRUD-Login_CI-4/blob/master/view2-form_edit.PNG)
 
-10.
+10. Buka Browser dan jalankan [ci-4](http://localhost:8080/user/)
 
-11. 
+11. Tampilan awal user [ci-4](http://localhost:8080/user/) <br><br>
+![](https://github.com/latifah016/CRUD-Login_CI-4/blob/master/1.%20tampilan%20home%20user.PNG)
 
 12.   
