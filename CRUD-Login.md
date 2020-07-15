@@ -15,18 +15,18 @@
 * `function __construct {... }` untuk mengkoneksikan ke database <br>
 * `function tampildata(){....}` untuk menampilkan data dari database. <br>
 * `fuction simpan($data){....}` untuk menyimpan data user yang di tambahkan dari formtambah. <br>
-* `function ambildata($id){....}` untuk <br>
-* `function hapusdata($id){....}` untuk <br>
-* `function update($data, $id){....}` untuk <br>
+* `function ambildata($id){....}` untuk mengambil data user yg akan di tampilkan pada formedit. <br>
+* `function update($data, $id){....}` untuk mengupdata data user dari form edit yang kemudian di masukan ke dalam database. <br>
+* `function hapusdata($id){....}` untuk menghapus data yang ada di dalam database yang di arahkan ke function hapus pada controlers, dengan mengambil uri segment dari data. <br>
 
 ![](https://github.com/latifah016/CRUD-Login_CI-4/blob/master/Models-UserModel.PNG)
 
 6. Buka Controllers User.php -> **app/Controllers/User.php** dan ketikan seperti berikut : <br>
-   ### * Controller untuk menampilakan user_view dan fungsi form-tambah serta simpan <br>
+   * Controller untuk menampilakan user_view dan fungsi form-tambah serta simpan <br>
    ![](https://github.com/latifah016/CRUD-Login_CI-4/blob/master/controllers1-user(formtambah%26simpan).PNG) <br>
-   ### * Controller untuk menampilakan fungsi form-edit dan hapus <br>
+   * Controller untuk menampilakan fungsi form-edit dan hapus <br>
    ![](https://github.com/latifah016/CRUD-Login_CI-4/blob/master/controllers2-user(formedit%26hapus).PNG) <br>
-   ### * Controller untuk menampilakan fungsi update pada viewformedit <br>
+   * Controller untuk menampilakan fungsi update pada viewformedit <br>
    ![](https://github.com/latifah016/CRUD-Login_CI-4/blob/master/controllers3-user(update).PNG)
 
 7. Buka Views user_view -> **app/Views/user_view.php** dan ketikan seperti berikut : <br>
