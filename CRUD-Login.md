@@ -32,13 +32,13 @@
    ![](https://github.com/latifah016/CRUD-Login_CI-4/blob/master/view2-user_view.PNG)
 
 8. Buka Views viewformedit -> **app/Views/viewformedit.php** dan ketikan seperti berikut : <br>
-   * 
+   * `<?= form_open('user/update') ?>....<?= form_close(); ?>` untuk membuat form edit dan mengaharkan ke controller /update setellah form berhasil di submit & `<input type="..." name="..." size="30" value="<?= $...?>">` untuk menginputkan data user baru kedatabase yang di bawa ke fungsi update. <br>
 
-   * 
+   ![](https://github.com/latifah016/CRUD-Login_CI-4/blob/master/view1-form_edit.PNG)<br>
+
+   ![](https://github.com/latifah016/CRUD-Login_CI-4/blob/master/view2-form_edit.PNG)
 
 9. Buka Views viewformtambah -> **app/Views/viewformtambah.php** dan ketikan seperti berikut : <br>
-   * 
-
    * 
 
 10.
