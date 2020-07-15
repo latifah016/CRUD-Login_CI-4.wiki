@@ -45,9 +45,27 @@
 
    ![](https://github.com/latifah016/CRUD-Login_CI-4/blob/master/view2-form_edit.PNG)
 
-10. Buka Browser dan jalankan [ci-4](http://localhost:8080/user/)
+10. Buka Browser dan jalankan ci-4 `http://localhost:8080/user/`
 
-11. Tampilan awal user [ci-4](http://localhost:8080/user/) <br><br>
+11. Tampilan awal user `http://localhost:8080/user/` <br><br>
 ![](https://github.com/latifah016/CRUD-Login_CI-4/blob/master/1.%20tampilan%20home%20user.PNG)
 
-12.   
+12. Tampilan user ketika mengeklik link tambah `http://localhost:8080/user/formtambah` <br><br>
+![](https://github.com/latifah016/CRUD-Login_CI-4/blob/master/3.%20tampilan%20tambah%20user.PNG)
+
+13. Tampilan user/formtamabah ketika mengeklik link Simapan Data kemudian data tersipan dan kembali lagi ke `http://localhost:8080/user/` <br><br>
+![](https://github.com/latifah016/CRUD-Login_CI-4/blob/master/2.%20tampilan%20setelah%20user%20bertambah.PNG)
+
+14. 
+
+15. 
+
+16. 
+
+17. 
+
+18. 
+
+19. 
+
+20. 
