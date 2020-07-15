@@ -31,4 +31,18 @@
 
    ![](https://github.com/latifah016/CRUD-Login_CI-4/blob/master/view2-user_view.PNG)
 
-8. 
+8. Buka Views viewformedit -> **app/Views/viewformedit.php** dan ketikan seperti berikut : <br>
+   * 
+
+   * 
+
+9. Buka Views viewformtambah -> **app/Views/viewformtambah.php** dan ketikan seperti berikut : <br>
+   *
+
+   * 
+
+10.
+
+11. 
+
+12.   
