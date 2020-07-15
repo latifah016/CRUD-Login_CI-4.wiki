@@ -50,29 +50,29 @@
 11. Tampilan awal user `http://localhost:8080/user/` <br><br>
 ![](https://github.com/latifah016/CRUD-Login_CI-4/blob/master/1.%20tampilan%20home%20user.PNG)
 
-12. Tampilan user ketika mengeklik link **Tambah** `http://localhost:8080/user/formtambah` <br><br>
+12. Tampilan user ketika mengeklik link **Tambah** akan mengarah ke link `http://localhost:8080/user/formtambah` dan **menambah user_id=>1607 sbg berikut** :<br><br>
 ![](https://github.com/latifah016/CRUD-Login_CI-4/blob/master/3.%20tampilan%20tambah%20user.PNG)
 
-13. Tampilan user/formtamabah ketika mengeklik link **Simapan Data** kemudian data tersimpan dan kembali lagi ke `http://localhost:8080/user/` <br><br>
+13. Tampilan user/formtamabah ketika mengeklik link **Simapan Data** kemudian data tersimpan dan kembali lagi ke `http://localhost:8080/user/` dan **user_id=>1607 akan bertambah pada table user** <br><br>
 ![](https://github.com/latifah016/CRUD-Login_CI-4/blob/master/2.%20tampilan%20setelah%20user%20bertambah.PNG)
 
-14. Tampilan user ketika mengeklik link **Edit** `http://localhost:8080/user/formedit` <br>
+14. Tampilan user ketika mengeklik link **Edit** pada **user_id=>1606** dan akan mengarah ke form `http://localhost:8080/user/formedit` <br>
     * Tampilan sebelum di edit <br>
     ![](https://github.com/latifah016/CRUD-Login_CI-4/blob/master/4.%20tampilan%20form%20edit.PNG) <br>
 
     * Tampilan setelah di edit <br>
     ![](https://github.com/latifah016/CRUD-Login_CI-4/blob/master/5.%20tampilan%20edit%20user%20form%20edit.PNG)
 
-15. Tampilan user/formedit ketika mengeklik link **Update Data** kemudian data tersimpan dan kembali lagi ke `http://localhost:8080/user/` <br><br>
+15. Tampilan user/formedit ketika mengeklik link **Update Data** kemudian data tersimpan dan kembali lagi ke `http://localhost:8080/user/` **pada user_id=>1606** <br><br>
 ![](https://github.com/latifah016/CRUD-Login_CI-4/blob/master/6.%20tampilan%20user%20setelah%20di%20update.PNG)
 
-16. Tampilan user ketika mengeklik link **Delete** pada user_id=>1607 dan akan muncul alert pesan Apakah Anda Yakin Akan menghapus User dan muncul kondisi OK dan Cancel <br><br>
+16. Tampilan user ketika mengeklik link **Delete** pada **user_id=>1607** dan akan muncul alert pesan Apakah Anda Yakin Akan menghapus User dan muncul kondisi OK dan Cancel <br><br>
 ![](https://github.com/latifah016/CRUD-Login_CI-4/blob/master/7.%20alert%20delete.PNG)
 
 17. Tampilan user ketika mengeklik link **Cancel** maka alert akan hilang dan kembali ke tampilan awal user <br><br>
 ![](https://github.com/latifah016/CRUD-Login_CI-4/blob/master/6.%20tampilan%20user%20setelah%20di%20update.PNG)
 
-18. Tampilan user ketika mengeklik link **OK** maka row pada user_id=>1607 akan terhapus <br><br>
+18. Tampilan user ketika mengeklik link **OK** maka row pada **user_id=>1607** akan terhapus <br><br>
 ![](https://github.com/latifah016/CRUD-Login_CI-4/blob/master/8.%20alert%20delete%20ok.PNG)
 
-**## 19. Yeahhh, Selesai...!!!**
+# 19. Yeahhh, Selesai...!!!
