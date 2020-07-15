@@ -15,8 +15,8 @@
 ![](https://github.com/latifah016/CRUD-Login_CI-4/blob/master/Models-UserModel.PNG)
 
 6. Buka Controllers User.php -> **app/Controllers/User.php** dan ketikan seperti berikut : <br>
-### * Controller untuk menampilakan user_view dan fungsi tambah user serta simpan <br><br>
-![](https://github.com/latifah016/CRUD-Login_CI-4/blob/master/controllers1-user(formtambah%26simpan).PNG) <br>
+   ### * Controller untuk menampilakan user_view dan fungsi tambah user serta simpan <br><br>
+   ![](https://github.com/latifah016/CRUD-Login_CI-4/blob/master/controllers1-user(formtambah%26simpan).PNG) <br>
 
 
 7. Buka Views user_view -> **app/Views/user_view.php** dan ketikan seperti berikut : <br><br>
