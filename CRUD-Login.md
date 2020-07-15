@@ -24,6 +24,7 @@
 
 7. Buka Views user_view -> **app/Views/user_view.php** dan ketikan seperti berikut : <br>
    * `<a href="<?= base_url('user/formtambah'); ?>">Tambah</a>` untuk menambah datauser dan mengarahkan ke controller formtambah & `<tbody>....</tbody>` untuk menampilkan isi row dari database. <br>
+
 ![](https://github.com/latifah016/CRUD-Login_CI-4/blob/master/view1-user_view.PNG) <br>
 ![](https://github.com/latifah016/CRUD-Login_CI-4/blob/master/view2-user_view.PNG)
 
