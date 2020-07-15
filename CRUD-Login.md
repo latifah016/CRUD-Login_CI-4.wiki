@@ -11,7 +11,10 @@
 
 4. Buka folder **ci_4-login menggunakan sublimetext**
 
-5. Buka Models UserModel.php -> **app/Models/UserModel** dan ketikan seperti berikut : <br><br>
+5. Buka Models UserModel.php -> **app/Models/UserModel** dan ketikan seperti berikut : <br>
+* `function __construct {... }` untuk mengkoneksikan ke database <br>
+
+
 ![](https://github.com/latifah016/CRUD-Login_CI-4/blob/master/Models-UserModel.PNG)
 
 6. Buka Controllers User.php -> **app/Controllers/User.php** dan ketikan seperti berikut : <br>
